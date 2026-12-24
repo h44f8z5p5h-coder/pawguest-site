@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pet Boarding Daily Report Card Generator — Free Template for Pet Sitters | PawGuest</title>
+<meta name="description" content="Free pet boarding daily report card generator for solo pet boarders and sitters. Fill in feeding, walks, toilet, mood and play, add a photo, then print or screenshot a polished daily update for pet owners. No sign-up, nothing uploaded.">
+<link rel="canonical" href="https://h44f8z5p5h-coder.github.io/pawguest-site/daily-report-card.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pet Boarding Daily Report Card Generator — Free for Pet Sitters">
+<meta property="og:description" content="Turn today's feeding, walk, toilet, mood and play notes into a polished report card you can print or screenshot for the owner. Free, no sign-up, photo stays on your device.">
+<meta property="og:url" content="https://h44f8z5p5h-coder.github.io/pawguest-site/daily-report-card.html">
+<meta property="og:site_name" content="PawGuest">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Pet Boarding Daily Report Card Generator">
+<meta name="twitter:description" content="Free daily report card maker for solo pet boarders and sitters. Fill, preview, print or screenshot.">
+<style>
+:root{--ink:#33241a;--muted:#7a6558;--accent:#c96f2e;--accent-dark:#a8551c;--cream:#fff8f0;--card:#fffdf9;--line:#f0ddc9;--soft:#fdf0e0;--green:#4c7a4f}
+*{box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;margin:0;color:var(--ink);background:var(--cream);line-height:1.55}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 18px 56px}
+header.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:22px}
+.brand{font-weight:800;font-size:20px;color:var(--ink);text-decoration:none}
+.top a.home{color:var(--accent-dark);font-weight:600;text-decoration:none}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.15;margin:0 0 12px;letter-spacing:-.02em}
+.lede{font-size:18px;color:#5b4636;max-width:760px;margin:0 0 8px}
+.privacy-note{color:var(--muted);font-size:14px;margin:0 0 26px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
+@media(max-width:820px){.grid{grid-template-columns:1fr}}
+.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 6px 24px rgba(120,72,20,.07)}
+.panel h2{margin:0 0 14px;font-size:20px}
+label{display:block;font-weight:650;font-size:14px;margin:14px 0 5px}
+label:first-of-type{margin-top:0}
+input,select,textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #e3cdb2;border-radius:10px;padding:10px 12px}
+input:focus,select:focus,textarea:focus{outline:3px solid rgba(201,111,46,.25);border-color:var(--accent)}
+textarea{resize:vertical;min-height:64px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.two{grid-template-columns:1fr}}
+.hint{font-size:13px;color:var(--muted);margin:5px 0 0}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+button{font:inherit;font-weight:700;border-radius:999px;padding:11px 18px;cursor:pointer;border:1.5px solid var(--accent)}
+button.primary{background:var(--accent);color:#fff}
+button.primary:hover{background:var(--accent-dark)}
+button.ghost{background:#fff;color:var(--accent-dark)}
+.status{font-size:14px;color:var(--green);min-height:1.4em;margin:10px 0 0}
+.preview-col{position:sticky;top:18px}
+@media(max-width:820px){.preview-col{position:static}}
+.report-card{background:var(--card);border:2px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 14px 36px rgba(120,72,20,.14)}
+.card-head{background:linear-gradient(135deg,#f6c177,#e08a3c);color:#fff;padding:22px 24px 18px;text-align:center}
+.card-head .paw{font-size:26px;line-height:1}
+.card-head .kicker{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;opacity:.92;margin-top:6px}
+.card-head h2{font-size:36px;line-height:1.1;margin:4px 0 2px;overflow-wrap:anywhere}
+.card-head .date{font-size:15px;opacity:.95}
+.photo-wrap{display:none;background:#f7e8d5}
+.photo-wrap img{display:block;width:100%;max-height:320px;object-fit:cover}
+.rows{padding:10px 24px 6px}
+.row{display:flex;gap:14px;padding:11px 0;border-bottom:1px dashed var(--line)}
+.row:last-child{border-bottom:none}
+.row .icon{font-size:22px;width:32px;text-align:center;flex:0 0 32px}
+.row .label{font-size:12px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--accent-dark)}
+.row .value{font-size:16px;overflow-wrap:anywhere;white-space:pre-wrap}
+.card-foot{padding:14px 24px 20px;text-align:center;color:var(--muted);font-size:14px}
+.card-foot .sitter{font-weight:700;color:var(--ink)}
+.screenshot-tip{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px;margin-top:14px}
+section.content{max-width:780px;margin:48px auto 0}
+section.content h2{font-size:26px;margin:34px 0 10px}
+section.content h3{font-size:18px;margin:22px 0 6px}
+section.content p,section.content li{color:#4c382a}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
+summary{font-weight:700;cursor:pointer}
+footer{max-width:780px;margin:52px auto 0;border-top:1px solid var(--line);padding-top:22px;color:var(--muted);font-size:15px}
+footer .brandline{color:var(--ink);font-weight:800;font-size:17px}
+footer a{color:var(--accent-dark)}
+@media print{
+  @page{margin:14mm}
+  body{background:#fff}
+  .wrap>*{display:none!important}
+  .wrap>.grid{display:block!important}
+  .grid>*{display:none!important}
+  .grid>.preview-col{display:block!important;position:static}
+  .preview-col>*{display:none!important}
+  .preview-col>.report-card{display:block!important;box-shadow:none;max-width:640px;margin:0 auto}
+  .report-card{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="index.html">🐾 PawGuest</a>
+    <a class="home" href="index.html">Support &amp; about</a>
+  </header>
+
+  <h1>Pet Boarding Daily Report Card Generator</h1>
+  <p class="lede">A free daily report card maker for solo pet boarders and pet sitters. Fill in today's feeding, walk, toilet, mood and play notes, add a photo if you like, and send the owner a polished update in under a minute.</p>
+  <p class="privacy-note">No sign-up and no tracking. Everything runs in your browser — your notes and photo never leave your device.</p>
+
+  <div class="grid">
+    <div class="panel" aria-label="Report card form">
+      <h2>Today's details</h2>
+      <form id="report-form" autocomplete="off">
+        <label for="pet-name">Pet's name</label>
+        <input id="pet-name" type="text" placeholder="e.g. Biscuit" maxlength="60">
+
+        <label for="report-date">Date</label>
+        <input id="report-date" type="date">
+
+        <label for="photo">Pet photo (optional)</label>
+        <input id="photo" type="file" accept="image/*">
+        <p class="hint">Previewed locally on your device only — the photo is not uploaded anywhere.</p>
+
+        <div class="two">
+          <div>
+            <label for="appetite">Feeding — appetite</label>
+            <select id="appetite">
+              <option value="">Select…</option>
+              <option>Ate everything 😋</option>
+              <option>Ate most of it</option>
+              <option>Ate about half</option>
+              <option>Picked at it</option>
+              <option>Didn't eat yet</option>
+            </select>
+          </div>
+          <div>
+            <label for="feeding-detail">Feeding details</label>
+            <input id="feeding-detail" type="text" placeholder="e.g. 2 meals, chicken &amp; rice" maxlength="120">
+          </div>
+        </div>
+
+        <label for="walk">Walk / activity</label>
+        <input id="walk" type="text" placeholder="e.g. Two walks, 30 min each — loved the park" maxlength="160">
+
+        <label for="toilet">Toilet</label>
+        <select id="toilet">
+          <option value="">Select…</option>
+          <option>All normal 💩</option>
+          <option>Pee and poop, both normal</option>
+          <option>Pee only so far</option>
+          <option>A little soft — keeping an eye on it</option>
+          <option>No toilet yet today</option>
+        </select>
+
+        <div class="two">
+          <div>
+            <label for="mood">Mood</label>
+            <select id="mood">
+              <option value="">Select…</option>
+              <option>😄 Happy &amp; relaxed</option>
+              <option>🥰 Cuddly</option>
+              <option>🤪 Full of beans</option>
+              <option>😌 Calm &amp; sleepy</option>
+              <option>🙂 Settling in</option>
+              <option>🥺 A little homesick</option>
+            </select>
+          </div>
+          <div>
+            <label for="play">Play</label>
+            <input id="play" type="text" placeholder="e.g. Fetch in the garden, tug with rope toy" maxlength="160">
+          </div>
+        </div>
+
+        <label for="notes">Notes for the owner</label>
+        <textarea id="notes" placeholder="Anything sweet or important — a funny moment, medication given, how they slept…" maxlength="500"></textarea>
+
+        <label for="sitter">Your name / business name (optional)</label>
+        <input id="sitter" type="text" placeholder="e.g. Sam at Sunny Paws Boarding" maxlength="80">
+      </form>
+
+      <div class="actions">
+        <button type="button" class="primary" id="print-btn">🖨️ Print / save as PDF</button>
+        <button type="button" class="ghost" id="copy-btn">Copy as text</button>
+        <button type="button" class="ghost" id="sample-btn">Try a sample</button>
+        <button type="button" class="ghost" id="clear-btn">Clear</button>
+      </div>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+    </div>
+
+    <div class="preview-col">
+      <div class="report-card" id="report-card" aria-label="Daily report card preview">
+        <div class="card-head">
+          <div class="paw" aria-hidden="true">🐾</div>
+          <div class="kicker">Daily Report Card</div>
+          <h2 id="card-pet">Your Pet</h2>
+          <div class="date" id="card-date"></div>
+        </div>
+        <div class="photo-wrap" id="photo-wrap"><img id="card-photo" alt="Photo of the pet"></div>
+        <div class="rows" id="card-rows"></div>
+        <div class="card-foot">
+          <div id="card-sitter-line">With love from your sitter</div>
+          <div>🐾 Made with PawGuest</div>
+        </div>
+      </div>
+      <p class="screenshot-tip"><strong>To share:</strong> screenshot the card above and send it in your usual chat with the owner — or tap “Print / save as PDF” to save a clean copy. Only the card prints, not the whole page.</p>
+    </div>
+  </div>
+
+  <section class="content">
+    <h2>What should a pet boarding daily report card include?</h2>
+    <p>Owners don't need an essay — they need the handful of things they'd ask if they were standing next to you. A good daily report card covers the same basics every day, so owners can spot the pattern at a glance and relax:</p>
+    <ul>
+      <li><strong>Feeding:</strong> how much they ate and how keen they were. Appetite is the first thing owners worry about, and a pet who is eating well is usually a pet who is settling well.</li>
+      <li><strong>Walks and activity:</strong> how many walks, roughly how long, and anything they enjoyed. It proves the day had structure, not just a kennel and a bowl.</li>
+      <li><strong>Toilet:</strong> pee and poop, normal or not. Unglamorous, but it's the health signal owners and vets actually care about — and noting a soft stool early shows you're paying attention.</li>
+      <li><strong>Mood:</strong> happy, cuddly, sleepy, still settling in. One honest word beats a paragraph of reassurance.</li>
+      <li><strong>Play:</strong> what they played with and who with. This is the part owners screenshot and forward to family.</li>
+      <li><strong>Notes:</strong> medication given, how they slept, a small funny moment. One specific detail — “stole my slipper, looked very proud” — does more for trust than any template line.</li>
+      <li><strong>A photo:</strong> ideally of the pet relaxed, eating, or mid-play. A single good photo answers “is my pet okay?” faster than everything else combined.</li>
+    </ul>
+
+    <h2>Why a daily report card wins repeat bookings</h2>
+    <p>Boarding is a trust purchase. Owners hand over a family member to someone they may have met once, then spend the first day quietly worrying. A short report card at a predictable time each day removes that worry — and it quietly does your marketing for you. Owners forward the card to partners and family group chats, which puts your name in front of exactly the people who also own pets. When the next holiday comes around, the sitter who sent daily updates is the easy, safe choice, so rebooking feels obvious rather than like a fresh decision. It also protects you: a dated record of feeding, toilet and medication each day settles “but did he eat?” questions before they start, and shows professionalism if anything ever needs explaining.</p>
+    <p>The catch is time. Typing the same update from scratch for every guest, every evening, is where solo boarders give up. That's why this generator keeps the structure fixed — you tap through the same fields, add one personal line, screenshot, send. Consistency is the point: same card, same time, every day of the stay.</p>
+
+    <h2>How to use this free generator</h2>
+    <ol>
+      <li>Enter the pet's name and today's date.</li>
+      <li>Add a photo if you have a good one — it previews on your device only and is never uploaded.</li>
+      <li>Tap through feeding, walk, toilet, mood and play, then add one personal note.</li>
+      <li>Screenshot the finished card to send it in WhatsApp, iMessage or email, or print / save it as a PDF. “Copy as text” gives you a plain-text version for anywhere images don't fit.</li>
+    </ol>
+
+    <h2>Frequently asked questions</h2>
+    <details>
+      <summary>Is this pet boarding report card generator really free?</summary>
+      <p>Yes. It's a single web page with no sign-up, no watermark and no limit on how many cards you make. Use it for every guest, every day.</p>
+    </details>
+    <details>
+      <summary>Is my pet photo uploaded anywhere?</summary>
+      <p>No. The photo is read by your browser and shown in the preview on your own device. Nothing you type or select on this page is sent to a server — there is no account and no tracking.</p>
+    </details>
+    <details>
+      <summary>How do I send the report card to the owner?</summary>
+      <p>The quickest way is a screenshot of the card, sent in whatever chat you already use with the owner. You can also tap “Print / save as PDF” for a clean file, or “Copy as text” to paste the update as plain text.</p>
+    </details>
+    <details>
+      <summary>What if a pet didn't eat or seems homesick?</summary>
+      <p>Say so, kindly and specifically. Owners trust honest updates far more than cheerful ones that later turn out to be glossed over. Note what you tried (“offered a little warm chicken, ate half”) and what you'll watch tomorrow — that turns worrying news into proof of good care.</p>
+    </details>
+    <details>
+      <summary>Can I use this for doggy daycare or pet sitting visits too?</summary>
+      <p>Absolutely. The same fields work for a daycare day, a drop-in visit or a house sit — just adjust the walk and feeding notes to match the visit.</p>
+    </details>
+  </section>
+
+  <footer>
+    <p class="brandline">🐾 PawGuest</p>
+    <p>PawGuest is a pet boarding log app for solo pet sitters and home boarders — see who's in house today, keep feeding, medication and vaccine dates on every pet profile, and send owners a daily report card with a photo.</p>
+    <p><strong>Coming soon to the App Store.</strong> In the meantime, this free report card generator is yours to use. Questions? <a href="mailto:ewan042626@gmail.com">ewan042626@gmail.com</a> · <a href="index.html">Support</a> · <a href="privacy.html">Privacy policy</a></p>
+  </footer>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var fields = {
+    pet: $("pet-name"), date: $("report-date"), photo: $("photo"),
+    appetite: $("appetite"), feedingDetail: $("feeding-detail"),
+    walk: $("walk"), toilet: $("toilet"), mood: $("mood"),
+    play: $("play"), notes: $("notes"), sitter: $("sitter")
+  };
+  var status = $("status");
+
+  function todayISO() {
+    var d = new Date();
+    var m = String(d.getMonth() + 1).padStart(2, "0");
+    var day = String(d.getDate()).padStart(2, "0");
+    return d.getFullYear() + "-" + m + "-" + day;
+  }
+  function prettyDate(iso) {
+    if (!iso) return "";
+    var parts = iso.split("-");
+    var d = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+    if (isNaN(d.getTime())) return iso;
+    return d.toLocaleDateString(undefined, { weekday: "long", year: "numeric", month: "long", day: "numeric" });
+  }
+  function feedingValue() {
+    var a = fields.appetite.value.trim();
+    var d = fields.feedingDetail.value.trim();
+    if (a && d) return a + " — " + d;
+    return a || d;
+  }
+  function rows() {
+    return [
+      { icon: "🍽️", label: "Feeding", value: feedingValue() },
+      { icon: "🦮", label: "Walk / activity", value: fields.walk.value.trim() },
+      { icon: "🚽", label: "Toilet", value: fields.toilet.value.trim() },
+      { icon: "💛", label: "Mood", value: fields.mood.value.trim() },
+      { icon: "🎾", label: "Play", value: fields.play.value.trim() },
+      { icon: "📝", label: "Notes", value: fields.notes.value.trim() }
+    ];
+  }
+  function render() {
+    $("card-pet").textContent = fields.pet.value.trim() || "Your Pet";
+    $("card-date").textContent = prettyDate(fields.date.value);
+    var container = $("card-rows");
+    container.textContent = "";
+    var shown = rows().filter(function (r) { return r.value; });
+    if (!shown.length) {
+      shown = [{ icon: "🐾", label: "Today", value: "Fill in today's details and the card updates as you type." }];
+    }
+    shown.forEach(function (r) {
+      var row = document.createElement("div"); row.className = "row";
+      var icon = document.createElement("div"); icon.className = "icon"; icon.setAttribute("aria-hidden", "true"); icon.textContent = r.icon;
+      var body = document.createElement("div");
+      var label = document.createElement("div"); label.className = "label"; label.textContent = r.label;
+      var value = document.createElement("div"); value.className = "value"; value.textContent = r.value;
+      body.appendChild(label); body.appendChild(value);
+      row.appendChild(icon); row.appendChild(body);
+      container.appendChild(row);
+    });
+    var sitter = fields.sitter.value.trim();
+    $("card-sitter-line").textContent = sitter ? "With love from " + sitter : "With love from your sitter";
+  }
+  function setStatus(msg) { status.textContent = msg; }
+
+  Object.keys(fields).forEach(function (k) {
+    if (k === "photo") return;
+    fields[k].addEventListener("input", render);
+    fields[k].addEventListener("change", render);
+  });
+
+  fields.photo.addEventListener("change", function () {
+    var file = fields.photo.files && fields.photo.files[0];
+    if (!file) return;
+    var reader = new FileReader();
+    reader.onload = function () {
+      $("card-photo").src = reader.result;
+      $("photo-wrap").style.display = "block";
+      setStatus("Photo added — it stays on your device.");
+    };
+    reader.onerror = function () { setStatus("Couldn't read that photo — try another one."); };
+    reader.readAsDataURL(file);
+  });
+
+  $("print-btn").addEventListener("click", function () { window.print(); });
+
+  $("copy-btn").addEventListener("click", function () {
+    var lines = ["🐾 Daily Report Card — " + (fields.pet.value.trim() || "Your Pet")];
+    var date = prettyDate(fields.date.value);
+    if (date) lines.push(date);
+    rows().forEach(function (r) { if (r.value) lines.push(r.icon + " " + r.label + ": " + r.value); });
+    var sitter = fields.sitter.value.trim();
+    lines.push(sitter ? "With love from " + sitter : "With love from your sitter");
+    var text = lines.join("\n");
+    function done() { setStatus("Copied — paste it into your chat with the owner."); }
+    function fallback() {
+      var ta = document.createElement("textarea");
+      ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); done(); }
+      catch (e) { setStatus("Copy didn't work here — screenshot the card instead."); }
+      document.body.removeChild(ta);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, fallback);
+    } else { fallback(); }
+  });
+
+  $("sample-btn").addEventListener("click", function () {
+    fields.pet.value = "Biscuit";
+    fields.appetite.value = "Ate everything 😋";
+    fields.feedingDetail.value = "2 meals, chicken & rice";
+    fields.walk.value = "Two walks, 30 min each — loved the park";
+    fields.toilet.value = "All normal 💩";
+    fields.mood.value = "😄 Happy & relaxed";
+    fields.play.value = "Fetch in the garden, then a long nap";
+    fields.notes.value = "Stole my slipper, looked very proud. Slept through the night.";
+    fields.sitter.value = "Sam at Sunny Paws Boarding";
+    render();
+    setStatus("Sample filled in — replace it with today's real details.");
+  });
+
+  $("clear-btn").addEventListener("click", function () {
+    ["pet", "appetite", "feedingDetail", "walk", "toilet", "mood", "play", "notes", "sitter"].forEach(function (k) { fields[k].value = ""; });
+    fields.photo.value = "";
+    $("card-photo").removeAttribute("src");
+    $("photo-wrap").style.display = "none";
+    fields.date.value = todayISO();
+    render();
+    setStatus("Cleared — ready for the next guest.");
+  });
+
+  fields.date.value = todayISO();
+  render();
+})();
+</script>
+</body>
+</html>
